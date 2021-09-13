@@ -21,7 +21,7 @@ def handleError(target_object):
 this is the implementation of error handler for project. to use it anywhere, you should pass the model object to check `DoesNotExist` for it.
 
 # Implementation
-to avoid overriding frequently methods of `BaseMarketManager`, inner functions has been used to provide us with `self` and `cls` object base on what class we are using. this is the implementation of `selectById` and fetch methods:
+to avoid overriding frequently methods of `BaseMarketManager`, inner funct‍ions has been used to provide us with `self` and `cls` object base on what class we are using. this is the implementation of `selectById` and ‍‍`fetch‍` methods:
 
 ```@classmethod
     def selectById(cls, identifier):
