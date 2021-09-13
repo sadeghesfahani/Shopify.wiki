@@ -1,7 +1,8 @@
 # Decorator
 to avoid mess as much as possible the decorator method has been used for wrap all the necessary functions and method with appropriate try and expect block. due to our special design behind the abstract market, all the DoesNotExist errors for any model can be caught easily by pass the targerObject to the decorator to avoid repeating over and over again for every single possible model.
 
-```def handleError(target_object):
+```
+def handleError(target_object):
     def decorator_handleError(func):
         @functools.wraps(func)
         def wrapper_handleError(*args, **kwargs):
